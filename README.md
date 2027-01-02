@@ -361,19 +361,7 @@ The results indicate that nutritional feature similarity provides useful informa
 
 ---
 
-## 📊 Visualizations
 
-The project includes a visualization comparing the performance of the three recommendation engines.
-
-### Similarity Engine Comparison
-
-This visualization compares the Macro, Micro, and Holistic engines using the raw/cooked matching evaluation.
-
-It helps identify which nutritional feature representation provides the strongest recommendation performance.
-
-![Similarity Engines](images/similarity_engines.png)
-
----
 
 ## 💻 Example Usage
 
